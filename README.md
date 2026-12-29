@@ -30,15 +30,21 @@ It all runs **on your own PC**: no account, no key, no daily limit.
 
 ## ⚡ Speed
 
-**Blink, and it's translated.** Measured in English and Japanese on a gaming PC, with nothing sent to a server and back:
+**Blink, and it's translated.**
 
 | | |
 |---:|---|
-| **0.5 s** | behind your voice: that is how closely the translated chatbox follows you **while you talk** |
-| **0.36 s** | after your last word, your whole sentence is in the chatbox, translated |
-| **0.34 s** | after their last word, the whole subtitle is in your view |
-| **0.04 s** | to translate a sign with five lines, after 0.4 s for reading it. In VR it is already read when your wrist comes up |
-| **11×** | faster speech recognition for all other languages with an NVIDIA card: 0.07 s a sentence instead of 0.8 s |
+| **0.75 s** | after you start talking, your first words are in the chatbox, translated |
+| **0.5 s** | behind your voice: that is how closely the chatbox follows you **while you talk** |
+| **0.36 s** | after your last word, your whole sentence is there (English or Japanese) |
+| **1.6 s** | after they start talking, the first words of the subtitle are in your view |
+| **0.6 s** | behind their voice: subtitles **while they talk** |
+| **0.34 s** | after their last word, the whole subtitle is there (English or Japanese) |
+| **0.46 s** | for every other language, with an NVIDIA card (1.1 s on the processor) |
+| **0.07 s** | to recognise a sentence on an NVIDIA card: **11× faster** than the processor |
+| **0.2 s** | to read a sign with five lines with Windows' text reading, 0.4 s with the app's own |
+| **0.04 s** | to translate all five lines |
+| **No wait** | for reading in VR: the sign has already been read when your wrist comes up |
 
 <p align="center"><img src="images/speed.png" alt="From the last word to its translation, in seconds: what you say in English or Japanese 0.36, what they say in English or Japanese 0.34, other languages on an NVIDIA card 0.46, other languages on the processor 1.1" width="90%"></p>
 
@@ -49,7 +55,7 @@ English and Japanese are this fast **without using your graphics card at all**, 
 
 Spoken sentences, played to the app in real time on a gaming PC with an RTX 4090, everything offline and without VRChat running. Each time is the middle one of all sentences, until the whole translation is shown. Your speech was in English, theirs in Japanese, "other languages" in Korean with the *Balanced* model, each with the language chosen.
 
-While someone is talking, the first words come 0.75 s after you begin (chatbox) and 1.6 s after they begin (subtitles). After that, the middle word is 0.5 s and 0.6 s behind the voice. With Whisper on the processor it is nearly two seconds.
+The words shown while someone is talking were measured in the same way, in English and Japanese: each time is that of the middle word. With Whisper on the processor they are nearly two seconds behind.
 
 A slower PC, or a game that keeps it busy, takes longer. So does Whisper on the processor when it has to find out the language first (about twice as long), and languages that are translated online.
 </details>
@@ -204,7 +210,7 @@ From and into any of these (Greek: only from it).
 It is only needed to speed up languages other than English and Japanese. The setup offers what fits your card, and Settings can remove it again.
 
 - **NVIDIA:** the 11× from above, with two files from NVIDIA.
-- **AMD and Intel: experimental**, and not tested on many cards yet. VRCGaijin tries it out on your PC first and uses the card only if it gets the words right and beats your processor. Tell us in the VRChat group how your card does!
+- **AMD and Intel: experimental**, and not tested on many cards yet. VRCGaijin tries it out on your PC first and uses the card only if it gets the words right and beats your processor.
 
 ### What gets downloaded
 
