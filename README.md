@@ -40,7 +40,7 @@ It all runs **on your own PC**: no account, no key, no daily limit.
 | **1.6 s** | after they start talking, the first words of the subtitle are in your view |
 | **0.6 s** | behind their voice: subtitles **while they talk** |
 | **0.34 s** | after their last word, the whole subtitle is there (English or Japanese) |
-| **0.46 s** | for every other language, with an NVIDIA card (1.1 s on the processor) |
+| **0.46 s** | for other languages, with an NVIDIA card (1.1 s on the processor) |
 | **0.07 s** | to recognise a sentence on an NVIDIA card: **11× faster** than the processor |
 | **0.2 s** | to read a sign with five lines with Windows' text reading, 0.4 s with the app's own |
 | **0.04 s** | to translate all five lines |
