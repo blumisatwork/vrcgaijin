@@ -1,0 +1,26 @@
+VRCGaijin - terms of use
+Copyright (c) 2026 blumisatwork
+
+VRCGaijin is free to use, for yourself, on stream and in videos.
+
+You may
+  - use it on as many computers as you like;
+  - pass on the unchanged zip file, free of charge, with a link to
+    https://github.com/blumisatwork/vrcgaijin
+
+You may not
+  - sell it, or charge for passing it on;
+  - pass on a changed version, or say that it is yours.
+
+The open-source libraries and the models that VRCGaijin uses keep their own licences, listed in
+THIRD_PARTY.txt (THIRD_PARTY.md on the project page) and in the "licenses" folder. Nothing above
+limits the rights those licences give you. That includes changing the LGPL libraries for your own
+use and taking apart as much of VRCGaijin as is needed to make it work with your changed version
+of them.
+
+VRCGaijin comes as it is, without any warranty. Machine translation makes mistakes: do not rely on
+it where a mistake would matter. As far as the law allows, the author is not liable for any damage
+that comes from using it.
+
+VRCGaijin is an independent project. It is not made, endorsed or supported by VRChat Inc., Valve,
+or any of the translation and speech services it can work with.
